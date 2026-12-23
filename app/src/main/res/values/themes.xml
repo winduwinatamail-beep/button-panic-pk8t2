@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ButtonPanicPK8T2" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/pk8_primary</item>
+        <item name="colorPrimaryVariant">@color/pk8_primary_dark</item>
+        <item name="colorSecondary">@color/pk8_accent</item>
+        <item name="android:windowBackground">@color/pk8_bg</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
