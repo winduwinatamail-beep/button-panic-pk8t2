@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pk8_primary">#1E3A8A</color>
+    <color name="pk8_primary_dark">#172554</color>
+    <color name="pk8_accent">#DC2626</color>
+    <color name="pk8_bg">#F8FAFC</color>
+    <color name="pk8_surface">#FFFFFF</color>
+    <color name="pk8_text_primary">#0F172A</color>
+    <color name="pk8_text_secondary">#475569</color>
+</resources>
