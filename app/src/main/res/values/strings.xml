@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PK8 T2 Panic</string>
+    <string name="offline_title">Tidak Ada Koneksi Internet</string>
+    <string name="offline_message">Pastikan data seluler atau Wi-Fi aktif agar tombol darurat SOS Pesona Kahuripan 8 Tahap 2 dapat terhubung ke server cloud.</string>
+    <string name="retry_button">Coba Hubungkan Ulang</string>
+    <string name="logo_desc">Logo Aplikasi SOS PK8 T2</string>
+    <string name="copyright_footer">© Copy Right 2026 By Windu Winata</string>
+</resources>
